@@ -47,3 +47,4 @@ Your name is Bob!
 # todas as mensagens caem dentro da janela de retenção e não sobra nada para resumir.
 # O middleware dispara mas não faz nada de efetivo — o contexto continua crescendo.
 # Para cobrir esse cenário, considere usar keep=("tokens", N) em vez de contagem de mensagens.
+# Na dúvida, perguntar para o Cloude Code
